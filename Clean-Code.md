@@ -1,0 +1,1 @@
+A Function should do only 1 thing well
